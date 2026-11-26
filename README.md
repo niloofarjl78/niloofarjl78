@@ -63,6 +63,16 @@ An IoT-oriented project exploring sensor-based environmental monitoring, real-ti
 
 [Explore Project](https://github.com/niloofarjl78/smart-forest-monitoring)
 
+### 04. Battery Digital Twin
+
+*Explainable Battery Health Estimation & Predictive Modelling*
+
+A Python-based Digital Twin prototype for lithium-ion battery health monitoring, combining operational and impedance measurements with machine learning to estimate State of Health (SoH) and evaluate battery degradation across multiple cells.
+
+**Technologies & Methods:** Python · Machine Learning · Ridge Regression · Battery Analytics · Impedance Analysis · LOBO Cross-Validation
+
+[Explore Project](https://github.com/niloofarjl78/battery-digital-twin)
+
 ---
 
 ## EDUCATION
